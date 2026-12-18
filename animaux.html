@@ -1,0 +1,539 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Paws - Animals</title>
+
+    <link rel="stylesheet" href="animaux.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <a href="index.html" class="logo" >Happy Paws</a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="index.html#about">Why adopt?</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+    </header>
+
+
+    <!-- ANIMALS -->
+    <main>
+    <section id="animals">
+
+        <br>
+        <br>
+
+        <!-- DOGS -->
+        <h2 id="dogs">Our Dogs!</h2>
+        <br>
+
+        <div class="dog-filter-system">
+
+            <input type="radio" name="dog-filter" id="all-dogs" checked>
+            <input type="radio" name="dog-filter" id="golden">
+            <input type="radio" name="dog-filter" id="labrador">
+            <input type="radio" name="dog-filter" id="beagle">
+            <input type="radio" name="dog-filter" id="border-collie">
+            <input type="radio" name="dog-filter" id="german-shepherd">
+            <input type="radio" name="dog-filter" id="boston">
+            <input type="radio" name="dog-filter" id="husky">
+            <input type="radio" name="dog-filter" id="cocker">
+            <input type="radio" name="dog-filter" id="shiba">
+            <input type="radio" name="dog-filter" id="pomeranian">
+
+
+            <div class="dog-filters">
+
+                <label for="all-dogs">All dogs</label>
+                <label for="golden">Golden Retriever</label>
+                <label for="labrador">Labrador</label>
+                <label for="beagle">Beagle</label>
+                <label for="border-collie">Border Collie</label>
+                <label for="german-shepherd">German Shepherd</label>
+                <label for="boston">Boston Terrier</label>
+                <label for="husky">Husky</label>
+                <label for="cocker">Cocker Spaniel</label>
+                <label for="shiba">Shiba Inu</label>
+                <label for="pomeranian">Pomeranian</label>
+
+            </div>
+
+
+            <div class="cards dog-cards">
+
+
+                <div class="card golden">
+
+                    <h3>Rex</h3>
+
+                    <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=600&h=400&q=80"
+                         alt="Rex, Golden Retriever"
+                         class="card-img">
+
+                    <p class="info">Dog · Golden Retriever · 3 years</p>
+
+                    <p>Friendly and full of energy. He loves to play fetch.</p>
+
+                    <label for="rex-modal" class="card-button">Meet me</label>
+
+                </div>
+
+
+                <div class="card labrador">
+
+                    <h3>Bella</h3>
+
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/4/4a/Black_Labrador_Retriever_portrait.jpg"
+                         alt="Bella, Labrador Retriever"
+                         class="card-img">
+
+                    <p class="info">Dog · Labrador · 2 years</p>
+
+                    <p>Sweet and affectionate. She loves being around people.</p>
+
+                    <label for="bella-modal" class="card-button">Meet me</label>
+
+                </div>
+
+
+                <div class="card beagle">
+
+                    <h3>Oscar</h3>
+
+                    <img src="https://udivitelno.com/images/10/sobaki-porody-bigl/3-%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82%20%D1%81%D0%BE%D0%B1%D0%B0%D0%BA%D0%B8%20%D0%BF%D0%BE%D1%80%D0%BE%D0%B4%D1%8B%20%D0%B1%D0%B8%D0%B3%D0%BB%D1%8C.jpg"
+                         alt="Oscar, Beagle"
+                         class="card-img">
+
+                    <p class="info">Dog · Beagle · 4 years</p>
+
+                    <p>Playful and curious. He enjoys discovering new places.</p>
+
+                    <label for="oscar-modal" class="card-button">Meet me</label>
+
+                </div>
+
+
+                <div class="card border-collie">
+
+                    <h3>Luna</h3>
+
+                    <img src="https://paradepets.com/.image/c_fill%2Cw_1200%2Ch_1200%2Cg_faces%3Acenter/NTowMDAwMDAwMDAwMTU3OTI2/border_collie.jpg"
+                         alt="Luna, Border Collie"
+                         class="card-img">
+
+                    <p class="info">Dog · Border Collie · 1 year</p>
+
+                    <p>Gentle and energetic. She loves long walks.</p>
+
+                    <label for="luna-modal" class="card-button">Meet me</label>
+
+                </div>
+
+
+                <div class="card german-shepherd">
+
+                    <h3>Max</h3>
+
+                    <img src="https://www.prochlupacky.cz/user/articles/images/hlava-nemecky-ovcak.jpg"
+                         alt="Max, German Shepherd"
+                         class="card-img">
+
+                    <p class="info">Dog · German Shepherd · 5 years</p>
+
+                    <p>Friendly and sociable. He loves playing with other dogs.</p>
+
+                    <label for="max-modal" class="card-button">Meet me</label>
+
+                </div>
+
+
+                <div class="card beagle">
+
+                    <h3>Daisy</h3>
+
+                    <img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&w=600&h=400&q=80"
+                         alt="Daisy, Beagle"
+                         class="card-img">
+
+                    <p class="info">Dog · Beagle · 3 years</p>
+
+                    <p>Calm and loving. She enjoys cuddles and quiet moments.</p>
+
+                    <label for="daisy-modal" class="card-button">Meet me</label>
+
+                </div>
+
+
+                <div class="card boston">
+
+                    <h3>Charlie</h3>
+
+                    <img src="https://content.elmueble.com/medio/2024/05/06/boston-terrier_c5bee00e_1831176667_240506094248_900x900.jpg"
+                         alt="Charlie, Boston Terrier"
+                         class="card-img">
+
+                    <p class="info">Dog · Boston Terrier · 2 years</p>
+
+                    <p>Smart and cheerful. He loves learning new tricks.</p>
+
+                    <label for="charlie-modal" class="card-button">Meet me</label>
+
+                </div>
+
+
+                <div class="card husky">
+
+                    <h3>Nala</h3>
+
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1MSBDj0T-D8CHroSiF4gQ7Ocw6Zqc2ddP6c8bAq_Yp1Nke1rc0jGlUmSdTV1eq8X-0wEvpzdovv2ATPUdhKZ3fNTBZ-3_tfrfUt8G0-GQ&s=10"
+                         alt="Nala, Husky"
+                         class="card-img">
+
+                    <p class="info">Dog · Husky · 4 years</p>
+
+                    <p>Patient and affectionate. She is wonderful with families.</p>
+
+                    <label for="nala-modal" class="card-button">Meet me</label>
+
+                </div>
+
+
+                <div class="card cocker">
+
+                    <h3>Rocky</h3>
+
+                    <img src="https://thedogatlas.org/assets/breeds-ai/cocker-spaniel.webp?v=20260820"
+                         alt="Rocky, Cocker Spaniel"
+                         class="card-img">
+
+                    <p class="info">Dog · Cocker Spaniel · 3 years</p>
+
+                    <p>Adventurous and lively. He loves outdoor activities.</p>
+
+                    <label for="rocky-modal" class="card-button">Meet me</label>
+
+                </div>
+
+
+                <div class="card shiba">
+
+                    <h3>Milo</h3>
+
+                    <img src="https://www.min-inuzukan.com/data/dogKind/shiba/main_shiba_0e94f_detail.jpg"
+                         alt="Milo, Shiba Inu"
+                         class="card-img">
+
+                    <p class="info">Dog · Shiba Inu · 1 year</p>
+
+                    <p>Funny and energetic. He always brings joy to everyone.</p>
+
+                    <label for="milo-modal" class="card-button">Meet me</label>
+
+                </div>
+
+
+                <div class="card golden">
+
+                    <h3>Rubis</h3>
+
+                    <img src="https://www.hot-chilli-pepper.de/Bilder/ronco/Ronco1_klein.jpg"
+                         alt="Rubis, Golden Retriever"
+                         class="card-img">
+
+                    <p class="info">Dog · Golden Retriever · 2 years</p>
+
+                    <p>Lovely and gentle. She enjoys attention and affection.</p>
+
+                    <label for="rubis-modal" class="card-button">Meet me</label>
+
+                </div>
+
+
+                <div class="card pomeranian">
+
+                    <h3>Teddy</h3>
+
+                    <img src="https://images.squarespace-cdn.com/content/v1/5906a66ee3df2899b18ba584/1586904566728-UZJV0NC0OPNYWVINNFYV/Pom.jpg?format=2500w"
+                         alt="Teddy, Pomeranian"
+                         class="card-img">
+
+                    <p class="info">Dog · Pomeranian · 3 years</p>
+
+                    <p>Kind and loyal. He would make a wonderful companion.</p>
+
+                    <label for="teddy-modal" class="card-button">Meet me</label>
+
+                </div>
+
+            </div>
+
+
+            <!-- DOG INFORMATION WINDOWS -->
+            <input type="checkbox" id="rex-modal" class="dog-modal-toggle">
+
+            <div class="dog-overlay">
+                <div class="dog-overlay-content">
+
+                    <label for="rex-modal" class="close-overlay">×</label>
+
+                    <h3>Rex</h3>
+                    <p class="info">Golden Retriever · 3 years</p>
+                    <p>Rex is a friendly and playful dog. He loves running, playing fetch and spending time with people.</p>
+
+                </div>
+            </div>
+
+
+            <input type="checkbox" id="bella-modal" class="dog-modal-toggle">
+
+            <div class="dog-overlay">
+                <div class="dog-overlay-content">
+
+                    <label for="bella-modal" class="close-overlay">×</label>
+
+                    <h3>Bella</h3>
+                    <p class="info">Labrador · 2 years</p>
+                    <p>Bella is gentle and sociable. She enjoys cuddles, walks and meeting new friends.</p>
+
+                </div>
+            </div>
+
+
+            <input type="checkbox" id="oscar-modal" class="dog-modal-toggle">
+
+            <div class="dog-overlay">
+                <div class="dog-overlay-content">
+
+                    <label for="oscar-modal" class="close-overlay">×</label>
+
+                    <h3>Oscar</h3>
+                    <p class="info">Beagle · 4 years</p>
+                    <p>Oscar is curious and adventurous. He loves exploring, sniffing around and going on walks.</p>
+
+                </div>
+            </div>
+
+
+            <input type="checkbox" id="luna-modal" class="dog-modal-toggle">
+
+            <div class="dog-overlay">
+                <div class="dog-overlay-content">
+
+                    <label for="luna-modal" class="close-overlay">×</label>
+
+                    <h3>Luna</h3>
+                    <p class="info">Border Collie · 1 year</p>
+                    <p>Luna is intelligent and full of energy. She enjoys learning tricks and playing outdoors.</p>
+
+                </div>
+            </div>
+
+
+            <input type="checkbox" id="max-modal" class="dog-modal-toggle">
+
+            <div class="dog-overlay">
+                <div class="dog-overlay-content">
+
+                    <label for="max-modal" class="close-overlay">×</label>
+
+                    <h3>Max</h3>
+                    <p class="info">German Shepherd · 5 years</p>
+                    <p>Max is loyal and confident. He loves outdoor activities and spending time with his favourite people.</p>
+
+                </div>
+            </div>
+
+
+            <input type="checkbox" id="daisy-modal" class="dog-modal-toggle">
+
+            <div class="dog-overlay">
+                <div class="dog-overlay-content">
+
+                    <label for="daisy-modal" class="close-overlay">×</label>
+
+                    <h3>Daisy</h3>
+                    <p class="info">Beagle · 3 years</p>
+                    <p>Daisy is sweet and affectionate. She loves relaxing at home and enjoying gentle walks.</p>
+
+                </div>
+            </div>
+
+
+            <input type="checkbox" id="charlie-modal" class="dog-modal-toggle">
+
+            <div class="dog-overlay">
+                <div class="dog-overlay-content">
+
+                    <label for="charlie-modal" class="close-overlay">×</label>
+
+                    <h3>Charlie</h3>
+                    <p class="info">Boston Terrier · 2 years</p>
+                    <p>Charlie is funny and clever. He enjoys playing, learning tricks and being around people.</p>
+
+                </div>
+            </div>
+
+
+            <input type="checkbox" id="nala-modal" class="dog-modal-toggle">
+
+            <div class="dog-overlay">
+                <div class="dog-overlay-content">
+
+                    <label for="nala-modal" class="close-overlay">×</label>
+
+                    <h3>Nala</h3>
+                    <p class="info">Husky · 4 years</p>
+                    <p>Nala is affectionate and adventurous. She loves long walks and discovering new places.</p>
+
+                </div>
+            </div>
+
+
+            <input type="checkbox" id="rocky-modal" class="dog-modal-toggle">
+
+            <div class="dog-overlay">
+                <div class="dog-overlay-content">
+
+                    <label for="rocky-modal" class="close-overlay">×</label>
+
+                    <h3>Rocky</h3>
+                    <p class="info">Cocker Spaniel · 3 years</p>
+                    <p>Rocky is cheerful and energetic. He enjoys playing outside and spending time with his family.</p>
+
+                </div>
+            </div>
+
+
+            <input type="checkbox" id="milo-modal" class="dog-modal-toggle">
+
+            <div class="dog-overlay">
+                <div class="dog-overlay-content">
+
+                    <label for="milo-modal" class="close-overlay">×</label>
+
+                    <h3>Milo</h3>
+                    <p class="info">Shiba Inu · 1 year</p>
+                    <p>Milo is independent but playful. He loves exploring and spending time outdoors.</p>
+
+                </div>
+            </div>
+
+
+            <input type="checkbox" id="rubis-modal" class="dog-modal-toggle">
+
+            <div class="dog-overlay">
+                <div class="dog-overlay-content">
+
+                    <label for="rubis-modal" class="close-overlay">×</label>
+
+                    <h3>Rubis</h3>
+                    <p class="info">Golden Retriever · 2 years</p>
+                    <p>Rubis is gentle and loving. She enjoys cuddles, playing and being close to people.</p>
+
+                </div>
+            </div>
+
+
+            <input type="checkbox" id="teddy-modal" class="dog-modal-toggle">
+
+            <div class="dog-overlay">
+                <div class="dog-overlay-content">
+
+                    <label for="teddy-modal" class="close-overlay">×</label>
+
+                    <h3>Teddy</h3>
+                    <p class="info">Pomeranian · 3 years</p>
+                    <p>Teddy is small, cheerful and affectionate. He loves attention and relaxing with his family.</p>
+
+                </div>
+            </div>
+
+        </div>
+
+
+        <br>
+        <br>
+
+
+        <!-- CATS -->
+        <h2>Our Cats!</h2>
+        <br>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <h3>Mia</h3>
+
+                <img src="images/mia.png"
+                     alt="Mia, a cat"
+                     class="card-img">
+
+                <p class="info">Cat · 2 years</p>
+
+                <p>Calm and cuddly. She loves sleeping in the sun.</p>
+
+                <a href="#contact" class="card-button">Learn more</a>
+
+            </div>
+
+        </div>
+
+
+        <br>
+
+
+        <!-- RABBITS -->
+        <h2>Our Rabbits!</h2>
+        <br>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <h3>Caramel</h3>
+
+                <img src="images/caramel.png"
+                     alt="Caramel, a rabbit"
+                     class="card-img">
+
+                <p class="info">Rabbit · 2 years</p>
+
+                <p>Calm and cuddly. She loves sleeping in the sun.</p>
+
+                <a href="#contact" class="card-button">Learn more</a>
+
+            </div>
+
+        </div>
+
+        <br>
+
+    </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer id="contact">
+
+        <p>adresse</p>
+
+        <p>📞 020992665 · ✉️ hello@happypaws.example</p>
+
+        <p>© 2026 Happy Paws Shelter - school project</p>
+
+    </footer>
+
+</body>
+</html>

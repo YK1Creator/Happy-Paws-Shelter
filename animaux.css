@@ -1,0 +1,428 @@
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+    background: #fffaf3;
+    min-height: 100vh;    
+    display: flex;
+    flex-direction: column;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* HEADER AND NAVIGATION MENU */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background: white;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #e07a1f;
+}
+
+nav a {
+    margin-left: 20px;
+    color: #333;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #e07a1f;
+}
+
+/* ANIMAL CARDS */
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.card {
+    width: 250px;
+    padding: 25px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* CARD IMAGES */
+
+.card-img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 8px;
+}
+
+/* CARD BUTTONS */
+
+.card-button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 22px;
+    background: #e07a1f;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background 0.3s ease,
+                transform 0.3s ease;
+}
+
+.card-button:hover {
+    background: #c4651a;
+}
+
+/* FOOTER */
+
+footer {
+    margin-top: auto;
+    padding: 25px;
+    background: #333;
+    color: white;
+    text-align: center;
+    line-height: 1.8;
+}
+
+/* DOG CARDS - HORIZONTAL SCROLLING */
+
+#animals .dog-cards {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    align-items: stretch;
+    gap: 24px;    
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 20px 12px 30px;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+}
+
+#animals .dog-cards .card {
+    position: relative;
+    flex: 0 0 270px;
+    width: 270px;
+    min-height: 390px;
+    display: flex;
+    flex-direction: column;
+    padding: 12px;
+    background: white;
+    border: 1px solid #eeeae2;
+    border-radius: 22px;
+    box-shadow: 0 5px 18px rgba(40, 50, 35, 0.07);    
+    overflow: hidden;
+    scroll-snap-align: start;
+    transition: transform 0.35s ease,
+                box-shadow 0.35s ease;
+}
+
+#animals .dog-cards .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 14px 30px rgba(40, 50, 35, 0.13);
+}
+
+/* DOG PHOTOS AND CARD INFORMATION */
+
+#animals .dog-cards .card-img {
+    width: 100%;
+    height: 190px;
+    flex-shrink: 0;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 15px;
+    margin-bottom: 17px;
+    transition: transform 0.45s ease;
+}
+
+#animals .dog-cards .card:hover .card-img {
+    transform: scale(1.025);
+}
+
+#animals .dog-cards .card::before {
+    content: "AVAILABLE";
+    position: absolute;
+    top: 215px;
+    right: 15px;
+    padding: 6px 9px;
+    border-radius: 20px;
+    background: #eaf1e8;
+    color: #426b4b;
+    font-size: 9px;
+    font-weight: bold;
+}
+
+#animals .dog-cards .card h3 {
+    order: 1;
+    margin: 0 5px 7px;
+    color: #263c2d;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+#animals .dog-cards .card .info {
+    margin: 0 5px 12px;
+    color: #8a9389;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+#animals .dog-cards .card p:not(.info) {
+    margin: 0 5px 18px;
+    color: #646d65;
+    font-size: 13px;
+    line-height: 1.65;    
+    flex-grow: 1;
+}
+
+/* DOG CARD BUTTON */
+
+#animals .dog-cards .card-button {
+    display: block;
+    margin: auto 3px 3px;
+    padding: 12px 15px;
+    background: #426b4b;
+    color: white;
+    border-radius: 12px;
+    font-size: 13px;
+    font-weight: bold;
+    transition: background 0.25s ease,
+                transform 0.25s ease;
+}
+
+#animals .dog-cards .card-button:hover {
+    background: #2f5238;
+    transform: translateY(-2px);
+}
+
+/* DOG CARD SCROLLBAR */
+
+#animals .dog-cards::-webkit-scrollbar {
+    height: 7px;
+}
+
+#animals .dog-cards::-webkit-scrollbar-thumb {
+    background: #bdcbb9;
+    border-radius: 20px;
+}
+
+#animals .dog-cards::-webkit-scrollbar-track {
+    background: #f0f1ed;
+    border-radius: 20px;
+}
+
+/* DOG BREED FILTERS */
+
+.dog-filter-system > input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.dog-filters {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin: 20px 0 30px;
+}
+
+.dog-filters label {
+    padding: 10px 16px;
+    border: 1px solid #dce5d9;
+    border-radius: 30px;
+    background: white;
+    color: #426b4b;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease,
+                color 0.3s ease;
+}
+
+.dog-filters label:hover {
+    background: #eaf1e8;
+}
+
+#all-dogs:checked ~ .dog-filters label[for="all-dogs"],
+#golden:checked ~ .dog-filters label[for="golden"],
+#labrador:checked ~ .dog-filters label[for="labrador"],
+#beagle:checked ~ .dog-filters label[for="beagle"],
+#border-collie:checked ~ .dog-filters label[for="border-collie"],
+#german-shepherd:checked ~ .dog-filters label[for="german-shepherd"],
+#boston:checked ~ .dog-filters label[for="boston"],
+#husky:checked ~ .dog-filters label[for="husky"],
+#cocker:checked ~ .dog-filters label[for="cocker"],
+#shiba:checked ~ .dog-filters label[for="shiba"],
+#pomeranian:checked ~ .dog-filters label[for="pomeranian"] {
+
+    background: #426b4b;
+    color: white;
+    border-color: #426b4b;
+}
+
+/* FILTER THE DOG CARDS */
+
+#golden:checked ~ .dog-cards .card:not(.golden),
+#labrador:checked ~ .dog-cards .card:not(.labrador),
+#beagle:checked ~ .dog-cards .card:not(.beagle),
+#border-collie:checked ~ .dog-cards .card:not(.border-collie),
+#german-shepherd:checked ~ .dog-cards .card:not(.german-shepherd),
+#boston:checked ~ .dog-cards .card:not(.boston),
+#husky:checked ~ .dog-cards .card:not(.husky),
+#cocker:checked ~ .dog-cards .card:not(.cocker),
+#shiba:checked ~ .dog-cards .card:not(.shiba),
+#pomeranian:checked ~ .dog-cards .card:not(.pomeranian) {
+
+    display: none;
+}
+
+/* DOG INFORMATION WINDOWS */
+
+.dog-modal-toggle {
+    position: fixed;
+    left: -10000px;
+    top: 0;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.dog-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    z-index: 99999;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: rgba(25, 35, 27, 0.65);
+}
+
+.dog-modal-toggle:checked + .dog-overlay {
+    display: flex;
+}
+
+.dog-overlay-content {
+    position: relative;
+    width: 100%;
+    max-width: 400px;
+    padding: 35px 30px;
+    background: white;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.2);
+    animation: dogModalAppear 0.3s ease;
+}
+
+@keyframes dogModalAppear {
+
+    from {
+        opacity: 0;
+        transform: translateY(15px) scale(0.96);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+
+}
+
+.dog-overlay-content h3 {
+    margin-bottom: 12px;
+    color: #426b4b;
+    font-size: 25px;
+}
+
+.dog-overlay-content p {
+    color: #555;
+    line-height: 1.7;
+}
+
+.dog-overlay-content .info {
+    margin-bottom: 15px;
+    color: #78917b;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* CLOSE BUTTON */
+
+.close-overlay {
+    position: absolute;
+    top: 10px;
+    right: 18px;
+    color: #777;
+    font-size: 28px;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.close-overlay:hover {
+    color: #426b4b;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 700px) {
+
+    
+    header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    
+    #animals .cards:not(.dog-cards) {
+        flex-direction: column;
+        align-items: center;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    #animals .dog-cards {
+        gap: 16px;
+    }
+
+    #animals .dog-cards .card {
+        flex-basis: 245px;
+        width: 245px;
+    }
+
+    
+    .dog-overlay-content {
+        padding: 30px 22px;
+    }
+
+}
