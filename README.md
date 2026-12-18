@@ -13,8 +13,8 @@ HTML5 et CSS3 uniquement (sans JavaScript). Les filtres par race et les fenêtre
 
 ## Répartition du travail
 
-- **Wassim** : page d'accueil et contact
-- **Youssef** : page animaux (HTML et CSS), section chiens, système de filtrage et responsive design
+- **Wassim** : page d'accueil et footer contact ainsi que la bar de navigation
+- **Youssef** : page animaux (HTML et CSS), section chiens, système de filtrage, connexion entre index.html et animaux.html ainsi qu'un bouton "logo" pour retourner sur l'index et le responsive design
 - ( a la maniere de la pazza gioia je ne peux pas faire de fichier séparer, Mia.png et Caramel.png sont dans un /images
 
 ## Lancer le projet
